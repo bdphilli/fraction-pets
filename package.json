@@ -1,0 +1,11 @@
+{
+  "name": "fraction-pets",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Gamified fraction learning with pet dogs and cats. Static web app (www/), ready to wrap with Capacitor.",
+  "scripts": {
+    "start": "python3 -m http.server 8080 --directory www",
+    "test": "node tests/generators.test.mjs",
+    "test:e2e": "node tests/e2e.cjs http://localhost:8080/"
+  }
+}
