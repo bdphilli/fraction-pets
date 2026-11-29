@@ -652,7 +652,7 @@ function runBonus(skills) {
       <section class="card q-card"><div class="prompt">${q.prompt}</div>${q.visual && !q.hideVisualUntilHint ? `<div class="visual">${q.visual}</div>` : ''}<div id="mount"></div><div class="row"><button class="btn big purple" id="check" disabled>Check</button></div></section></main>`;
     bindTopBar();
     const btn = $('#check');
-    const ui = renderQuestionUI(q, $('#mount'), (ready, auto) => { btn.disabled = !ready; if (auto && q.type === 'mc') submit(); });
+    const ui = renderQuestionUI(q, $('#mount'), (ready) => { btn.disabled = !ready; });
     const submit = () => {
       const r = grade(q, ui.get());
       if (r.incomplete) return;
