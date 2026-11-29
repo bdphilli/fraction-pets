@@ -649,7 +649,7 @@ function runBonus(skills) {
     app.innerHTML = `${topBar('Speedy Paws', 'home')}<main class="screen practice bonus-run">
       <div class="timerbar"><i id="timer" style="width:${(left / 60) * 100}%"></i></div>
       <div class="bonus-head"><span>⏱️ <b id="tleft">${left}</b>s</span><span>Score: <b>${score}</b></span></div>
-      <section class="card q-card"><div class="prompt">${q.prompt}</div><div id="mount"></div><div class="row"><button class="btn big purple" id="check" disabled>Check</button></div></section></main>`;
+      <section class="card q-card"><div class="prompt">${q.prompt}</div>${q.visual && !q.hideVisualUntilHint ? `<div class="visual">${q.visual}</div>` : ''}<div id="mount"></div><div class="row"><button class="btn big purple" id="check" disabled>Check</button></div></section></main>`;
     bindTopBar();
     const btn = $('#check');
     const ui = renderQuestionUI(q, $('#mount'), (ready, auto) => { btn.disabled = !ready; if (auto && q.type === 'mc') submit(); });
