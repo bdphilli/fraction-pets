@@ -54,4 +54,4 @@ The app loads the Baloo 2 font from Google Fonts and falls back to a system font
 
 ## Test link
 
-To try it locally, run `npm start` and open http://localhost:8080/. GitHub Pages is set up in `.github/workflows/pages.yml`: once the repo is public, turn it on under Settings → Pages → Source: GitHub Actions.
+To try it locally, run `npm start` and open http://localhost:8080/. Play online at https://fraction-pets.netlify.app (hosted on Netlify; `netlify.toml` publishes `www/`).
